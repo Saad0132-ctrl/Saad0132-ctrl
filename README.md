@@ -8,7 +8,7 @@
   <a href="mailto:muhammadsaadd8855@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email"></a>
 </div>
 
-## 👨‍💻 About Me
+<h2 align="left">👨‍💻 About Me</h2>
 
 I'm an SQA & Automation Engineer (SDET) with a full-stack development background. I build automation that catches problems early, and I understand the code behind the product I'm testing.
 
@@ -17,20 +17,30 @@ I'm an SQA & Automation Engineer (SDET) with a full-stack development background
 - ⚡ Reduced manual testing effort by 70% through one of my key automation projects
 - 🌐 Built web applications and REST APIs with the MERN stack and Next.js
 
-## 🧪 Testing & Automation
+<h2 align="center">🧪 Testing &amp; Automation</h2>
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge" alt="Selenium">
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge" alt="Cypress">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge" alt="Pytest">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge" alt="Postman">
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge" alt="k6">
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge" alt="JMeter">
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge" alt="OWASP ZAP">
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge" alt="Appium">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge" alt="Jira">
+</p>
 
-## 💻 Development Stack
+<h2 align="center">💻 Development Stack</h2>
 
-![Development stack](https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,mongodb,postgres,mysql,html,css,tailwind,redux,git,github,githubactions&perline=9)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,mongodb,postgres,mysql,html,css,tailwind,redux,git,github,githubactions&perline=9" alt="Development stack">
+</p>
 
-## 🌟 Goals
+<h2 align="left">🌟 Goals</h2>
 
 - 🥅 **2027:** Contribute to open-source testing and automation projects
 - 👯 Open to collaborating with developers and QA engineers
 - 💬 Let's connect if you're working on something exciting!
+
